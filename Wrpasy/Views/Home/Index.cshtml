@@ -1,8 +1,162 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿
+@{
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<!-- Hero Section -->
+<section class="py-5">
+    <div class="container py-4">
+        <p class="small-label text-red">Phone skins &amp; cases &middot; Printed in Kathmandu</p>
+
+        <h1 class="hero-title">Your phone,<br />printed your way.</h1>
+
+        <p class="fs-5 text-muted my-4">
+            Pick one of our designs or upload your own photo.<br />
+            You see it on your exact phone model before you pay.
+        </p>
+
+        <a href="#" class="btn btn-dark text-white px-4 py-2 me-4">Upload your design</a>
+        <a href="#" class="text-dark fw-bold d-inline-block mt-2">Browse the shop &rarr;</a>
+
+        <hr class="mt-5" />
+
+        <div class="d-flex flex-wrap">
+            <div class="me-4">
+                <h5 class="mb-0">Rs 850</h5>
+                <small class="text-muted">skins start at</small>
+            </div>
+            <div class="me-4">
+                <h5 class="mb-0">300 DPI</h5>
+                <small class="text-muted">print check on upload</small>
+            </div>
+            <div>
+                <h5 class="mb-0">eSewa</h5>
+                <small class="text-muted">pay from your wallet</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What We Print Section -->
+<section class="print-section border-top border-bottom py-5">
+    <div class="container py-4">
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <p class="small-label text-red">What we print</p>
+                <h2>Two things,<br />done properly.</h2>
+            </div>
+
+            <!-- Skins Card -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body p-4">
+                        <p class="small-label text-muted">01</p>
+                        <h3>Phone skins</h3>
+                        <p class="text-muted">
+                            Thin vinyl, cut to your model's camera and edges. Matte or gloss.
+                        </p>
+                        <a href="#" class="text-dark fw-bold text-decoration-none">From Rs 850 &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cases Card (change [PRICE] to your real price) -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body p-4">
+                        <p class="small-label text-muted">02</p>
+                        <h3>Phone cases</h3>
+                        <p class="text-muted">
+                            The same designs on a case, for when you want the protection too.
+                        </p>
+                        <a href="#" class="text-dark fw-bold text-decoration-none">From Rs [PRICE] &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="py-5">
+    <div class="container pt-4">
+        <h2 class="mb-4">How it works</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="step">
+                    <p class="step-number">1</p>
+                    <h5>Pick your phone</h5>
+                    <p class="text-muted">Choose your exact model so the cutouts line up with the camera.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="step">
+                    <p class="step-number">2</p>
+                    <h5>Add your design</h5>
+                    <p class="text-muted">See it live on your phone's outline. We tell you if the image is under 300 DPI.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="step">
+                    <p class="step-number">3</p>
+                    <h5>Pay and track it</h5>
+                    <p class="text-muted">Pay with eSewa, then follow your order under My orders.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Popular Designs Section -->
+<section class="pb-5">
+    <div class="container pb-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+            <h2>People are ordering</h2>
+            <a href="#" class="text-dark fw-bold">See all designs &rarr;</a>
+        </div>
+
+        <!-- Add images later inside the design-image divs -->
+        <div class="row g-4">
+            <div class="col-6 col-lg-3">
+                <div class="design-image" style="background-color: #efe3d3;"></div>
+                <div class="d-flex flex-wrap justify-content-between fw-bold mt-2">
+                    <span>Himal Dusk</span>
+                    <span>Rs 850</span>
+                </div>
+                <p class="small-label text-muted">Landscape</p>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="design-image" style="background-color: #e9e4da;"></div>
+                <div class="d-flex flex-wrap justify-content-between fw-bold mt-2">
+                    <span>Chiya Time</span>
+                    <span>Rs 900</span>
+                </div>
+                <p class="small-label text-muted">Handwritten</p>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="design-image" style="background-color: #dce4e8;"></div>
+                <div class="d-flex flex-wrap justify-content-between fw-bold mt-2">
+                    <span>Phewa Blue</span>
+                    <span>Rs 850</span>
+                </div>
+                <p class="small-label text-muted">Graphic</p>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="design-image" style="background-color: #ede2e0;"></div>
+                <div class="d-flex flex-wrap justify-content-between fw-bold mt-2">
+                    <span>Namaste Mode</span>
+                    <span>Rs 900</span>
+                </div>
+                <p class="small-label text-muted">Handwritten</p>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,50 +1,125 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>@ViewData["Title"] - Wrpasy</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Wrapsy</title>
+
     <script type="importmap"></script>
-    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
-    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
-    <link rel="stylesheet" href="~/Wrpasy.styles.css" asp-append-version="true"/>
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Bricolage+Grotesque:700,800|Instrument+Sans:400,500,700|IBM+Plex+Mono&display=swap" />
+
+    <link rel="stylesheet"
+          href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet"
+          href="~/css/site.css"
+          asp-append-version="true" />
+
+    <link rel="stylesheet"
+          href="~/Wrapsy.styles.css"
+          asp-append-version="true" />
 </head>
+
 <body>
-<header>
-    <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-        <div class="container-fluid">
-            <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">Wrpasy</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                <ul class="navbar-nav flex-grow-1">
-                    <li class="nav-item">
-                        <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-                    </li>
-                </ul>
+
+    <!-- Delivery Bar -->
+    <div class="dark-bg small-label text-center text-white p-2">
+        Free delivery inside Kathmandu, Lalitpur &amp; Bhaktapur &middot; Rs 200 anywhere else in Nepal
+    </div>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light border-bottom">
+            <div class="container">
+
+                <!-- Website Logo -->
+                <a class="navbar-brand logo text-dark"
+                   asp-controller="Home"
+                   asp-action="Index">wrapsy<span class="text-red">.</span></a>
+
+                <!-- Mobile Menu Button -->
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark me-2" href="#">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark me-2" href="#">Make your own</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#">My orders</a>
+                        </li>
+                    </ul>
+
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark me-2" href="#">Log in</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-dark text-white" href="#">Create account</a>
+                        </li>
+                    </ul>
+
+                </div>
             </div>
-        </div>
-    </nav>
-</header>
-<div class="container">
-    <main role="main" class="pb-3">
+        </nav>
+    </header>
+
+    <!-- Main Page Content -->
+    <main role="main">
         @RenderBody()
     </main>
-</div>
 
-<footer class="border-top footer text-muted">
-    <div class="container">
-        &copy; 2026 - Wrpasy - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-    </div>
-</footer>
-<script src="~/lib/jquery/dist/jquery.min.js"></script>
-<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-<script src="~/js/site.js" asp-append-version="true"></script>
-@await RenderSectionAsync("Scripts", required: false)
+    <!-- Footer -->
+    <footer class="dark-bg text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-lg-8">
+                    <h2 class="footer-logo">wrapsy<span class="text-red">.</span></h2>
+                    <p class="mb-0">Custom skins and cases for your phone. A university project, Kathmandu.</p>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <p class="small-label mb-2">Shop</p>
+                    <a href="#" class="d-block text-white mb-1">All designs</a>
+                    <a href="#" class="d-block text-white">Make your own</a>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <p class="small-label mb-2">Help</p>
+                    <a href="#" class="d-block text-white mb-1">My orders</a>
+                    <a href="#" class="d-block text-white">Delivery</a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
 </body>
 </html>
